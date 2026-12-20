@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <a href="https://fluxdeskk.github.io/FluxDesk/"><strong>Website</strong></a> ·
+  <a href="https://fluxdeskk.github.io/"><strong>Website</strong></a> ·
   <a href="https://github.com/Fluxdeskk/FluxDesk"><strong>Source code</strong></a> ·
   <a href="https://github.com/Fluxdeskk/FluxDesk/blob/main/guides/desktop.md">Desktop guide</a> ·
   <a href="https://github.com/Fluxdeskk/FluxDesk/blob/main/guides/teams.md">Teams guide</a> ·
