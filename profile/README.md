@@ -8,7 +8,7 @@
 <h3 align="center">Secure, open-source remote desktop</h3>
 
 <p align="center">
-  Share your screen, control another computer and send files.<br>
+  Screen sharing, remote control, file transfer and remote support.<br>
   Free for everyone. Personal sessions need no account.
 </p>
 
@@ -29,7 +29,7 @@
 
 ### Why FluxDesk?
 
-FluxDesk is a free, self-hosted alternative to TeamViewer, AnyDesk and Parsec. You get the whole app, with no paid plan and no locked features.
+FluxDesk is a free, self-hosted alternative to TeamViewer, AnyDesk, Parsec and RustDesk for Windows, macOS and Linux. Use it for remote access to your own computers, remote support or working from home. You get the whole app, with no paid plan and no locked features.
 
 | | |
 | --- | --- |
@@ -54,4 +54,4 @@ Version 1.0.0 is being prepared. You can [build FluxDesk from source](https://gi
 
 Testing on your own computers and [reporting what you find](https://github.com/Fluxdeskk/FluxDesk/issues) helps a lot.
 
-<sub>Licensed under the [GNU AGPL 3.0](https://github.com/Fluxdeskk/FluxDesk/blob/main/LICENSE). TeamViewer, AnyDesk and Parsec are trademarks of their owners, who are not affiliated with FluxDesk.</sub>
+<sub>Licensed under the [GNU AGPL 3.0](https://github.com/Fluxdeskk/FluxDesk/blob/main/LICENSE). TeamViewer, AnyDesk, Parsec and RustDesk are trademarks of their owners, who are not affiliated with FluxDesk.</sub>
